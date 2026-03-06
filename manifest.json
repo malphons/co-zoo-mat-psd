@@ -1,0 +1,22 @@
+{
+    "schema_version": "1.0",
+    "repo_id": "co-zoo-mat-psd",
+    "group": "matrix-space",
+    "category": "psd-matrices",
+    "label": "PSD Matrices",
+    "color_accent": "#d2a8ff",
+    "items": [{
+        "id": "psd-matrices",
+        "name": "PSD Matrices & Ellipsoids",
+        "short_description": "Symmetric positive-definite matrices define ellipsoids via their eigendecomposition and serve as the state space for inertia identification.",
+        "group": "matrix-space",
+        "category": "psd-matrices",
+        "tags": ["eigenvalues", "ellipsoids", "positive-definite", "quadratic-forms", "inertia"],
+        "year_introduced": 1878,
+        "key_paper": "Frobenius / Sylvester",
+        "complexity": "intermediate",
+        "color_accent": "#d2a8ff",
+        "use_cases": ["Inertia identification", "Covariance estimation", "Quadratic form geometry", "Lyapunov stability"],
+        "related_items": ["sdp-lmi", "log-det-barrier"]
+    }]
+}
